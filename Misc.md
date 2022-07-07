@@ -1,0 +1,1 @@
+* Debug kernel startup on boot up test VM
