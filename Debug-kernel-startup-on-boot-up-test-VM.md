@@ -1,7 +1,7 @@
 Requirements:
 - WinDBG
 - Private PDB
-- Fully configured and visible for debugger Device/VM which will.
+- Fully configured and visible for debugger Device/VM.
 
 Steps to start debug kernel:
 1. Attach to kernel (via IP, port and key)
