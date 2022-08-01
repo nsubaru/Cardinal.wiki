@@ -1,0 +1,2 @@
+[Cardinal metadata description](https://github.com/oratu0908/Cardinal/wiki/Cardinal-metadata-description)
+[Header structure for serialization](https://github.com/oratu0908/Cardinal/wiki/Header-structure-for-serialization)
