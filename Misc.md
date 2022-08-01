@@ -1,1 +1,1 @@
-* Debug kernel startup on boot up test VM
+* [Debug kernel startup on boot up test VM](https://github.com/oratu0908/Cardinal/wiki/Debug-kernel-startup-on-boot-up-test-VM)
