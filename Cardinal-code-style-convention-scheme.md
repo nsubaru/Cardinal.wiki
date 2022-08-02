@@ -1,4 +1,4 @@
-WARNING: This page is WIP.
+**WARNING: This page is WIP.**
 
 **General information:**
 Main idea of our code style is to make is **as readable as possible**. To achieve this goal we are **separating code into logic blocks**. Block separators for classes is **access modifiers** as for functions and methods is **empty line** .
