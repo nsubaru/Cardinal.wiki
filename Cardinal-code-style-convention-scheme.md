@@ -1,5 +1,3 @@
-**WARNING: This page is WIP.**
-
 **General information:**
 Main idea of our code style is to make is **as readable as possible**. To achieve this goal we are **separating code into logic blocks**. Block separators for classes is **access modifiers** as for functions and methods is **empty line** .
 
@@ -10,17 +8,17 @@ Each region must be separated be empty line.
 
 **Object description:**
 - All objects is considered as blocks and must have empty line between them.
-- All **public** class, structure, enum, etc. **must be commented**.(Except testing)
+- All **public** class, structure, enum, etc. **must be commented**(Except testing subsystem objects).
 
 **Class:**
 - If there is too many inheritance objects you need to write every one of them in new line.
-- Each block is defined by **access modifier** or **#pragma region**(block openings). 
+- Each block is defined by **access modifier** or/and **#pragma region**(block openings). 
 - Before next block opening empty line **must** be entered.
 - Each method inside block must be separated by **one empty line from another**. 
 - First method **must not** have to be separated from block opening. 
 - Every **method or property** inside public block **must be commented**.
 - Friend classes declaration **doesn't** have to be separated one from another but it can have some separation if it **can improve readability**.
-- At class end and start empty line **must not** be present
+- At class ending and beginning empty line **must not** be present.
 
 **Some examples:**
 
@@ -38,3 +36,31 @@ Friend classes layout example:
 
 Block openings combination and separations scheme
 ![image-be694bfe-89d1-47ee-a6d2-8658ba4634de](https://user-images.githubusercontent.com/33624022/182362168-5961553c-126c-47ef-9b97-c5a1d3a330f2.png)
+
+**Structures:**
+Our programming logic defines two types of structures: public and internal. They have different description styles.
+
+**Internal structures:**
+- Comments **not required**.
+- Variables are **not separated** by empty line.
+
+**Public structures:**
+- Structure and all properties **must be** commented.
+- Empty line after **each** property.
+- **No empty line** at end of structure.
+
+**Some examples:**
+Public structure:
+![image](https://user-images.githubusercontent.com/33624022/182376250-daf76324-6a00-4be6-81bb-fffdac92f4e8.png)
+
+Internal structure:
+![image](https://user-images.githubusercontent.com/33624022/182376405-55eb4e07-1388-45aa-8b4c-5b5f382567f5.png)
+
+**Enum:**
+- Enum must be commented.
+- All possible enum states **must be** commented.
+- Empty line after **each** state.
+- **No empty line** at end.
+
+**Example:**
+![image](https://user-images.githubusercontent.com/33624022/182377883-34afab19-0ee8-4d60-a75a-6ff7de7ea77a.png)
