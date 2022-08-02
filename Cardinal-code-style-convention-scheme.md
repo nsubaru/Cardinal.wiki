@@ -64,3 +64,6 @@ Internal structure:
 
 **Example:**
 ![image](https://user-images.githubusercontent.com/33624022/182377883-34afab19-0ee8-4d60-a75a-6ff7de7ea77a.png)
+
+**Service variables:**
+In some cases you need to include a special "service variables" to your objects (Most common case is inheritance from IDisposable). This variables have unique style, which ignores style of object where it's located. You can find this styles [here](https://github.com/oratu0908/Cardinal/wiki/Service-variables-code-style)
