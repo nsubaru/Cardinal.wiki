@@ -2,4 +2,4 @@
 * [Code convention for automation testing](https://github.com/oratu0908/Cardinal/wiki/Code-convention-for-automation-testing)
 * [Code convention in cxx kernel code](https://github.com/oratu0908/Cardinal/wiki/Code-convention-in-cxx-kernel-code)
 * [Cardinal code style convention scheme](https://github.com/oratu0908/Cardinal/wiki/Cardinal-code-style-convention-scheme)
-* [Service-variables-code-style](https://github.com/oratu0908/Cardinal/wiki/Service variables code style)
+* [Service variables code style](https://github.com/oratu0908/Cardinal/wiki/Service-variables-code-style)
