@@ -35,6 +35,7 @@ Example Cxx code:
 class RefCountT {
 private:
     SizeT value:
+
 public:
     ...
     void SetValue(SizeT newValue) const {
@@ -63,6 +64,7 @@ For public class variable use **Property** with **Getter** or **Getter and Sette
 class RefCountT {
 private:
     SizeT value:
+
 public:
     ...
     void SetValue(SizeT newValue) onst {
