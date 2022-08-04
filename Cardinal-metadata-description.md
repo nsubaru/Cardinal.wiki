@@ -3,7 +3,7 @@ The description of any type consists of next components:
 1. Formatted name, for example ```Cardinal::Boolean ```;
 2. Number from zero of class type, for example 0 for **Logic** type;
 3. The type size inside memory, without data, indicated by pointers\references is ```sizeof(T) ``` where T is a type. 
-For example: ```Cardinal::Boolean```;
+For example: ```1```;
 4. Static size, equal to size of the type or 0, if the type has a dynamic size. In this case, serialized data stores size before the data as a value of **SizeT** type;
 5. Additional static data hint. For custom structures it is a fields description. For tuple - number of elements, For string - code page of characters;
 6. Nested types, if any of them exists.
